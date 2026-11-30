@@ -36,7 +36,7 @@
 
 namespace Horde\Turba\Test\Unit;
 
-use \Turba;
+use Turba;
 use Horde_Secret;
 use Horde_Test_Setup;
 use Horde_Perms;

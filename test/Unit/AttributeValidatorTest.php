@@ -18,6 +18,9 @@ use Horde\Exception\InvalidDataThrowable;
 use Horde\Turba\AttributeValidator;
 use PHPUnit\Framework\TestCase;
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_AttributeValidatorTest extends TestCase
 {
     private AttributeValidator $validator;

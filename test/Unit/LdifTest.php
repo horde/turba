@@ -13,8 +13,11 @@ namespace Horde\Turba\Test\Unit;
 
 use Turba_Data_Ldif;
 use PHPUnit\Framework\Attributes\DataProvider;
-use \Horde_Data_Storage_Mock;
+use Horde_Data_Storage_Mock;
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_LdifTest extends TestBase
 {
     /**

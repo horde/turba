@@ -36,7 +36,7 @@ class Turba_Form_CreateAddressBook extends Horde_Form
     {
         // Need a clean cfgSources array
         $cfgSources = Turba::availableSources();
-        $config = $GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class);
+        $config = $GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class);
         $sharesSource = $config->get('shares.source');
         $driver = $GLOBALS['injector']
             ->getInstance('Turba_Factory_Driver')

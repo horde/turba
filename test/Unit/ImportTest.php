@@ -15,6 +15,9 @@ use Horde_Test_Setup;
 use Turba_Driver;
 use Horde_Icalendar;
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_ImportTest extends TestBase
 {
     protected static $nameMap = [

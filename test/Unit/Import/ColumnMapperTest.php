@@ -17,6 +17,9 @@
 use Horde\Turba\Import\ColumnMapper;
 use PHPUnit\Framework\TestCase;
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_Import_ColumnMapperTest extends TestCase
 {
     /** @var array<string, mixed> */

@@ -41,9 +41,7 @@ final class AttributeValidator
      * @param array $definitions  The attribute definitions from
      *                            attributes.php, keyed by attribute name.
      */
-    public function __construct(private readonly array $definitions)
-    {
-    }
+    public function __construct(private readonly array $definitions) {}
 
     /**
      * Validate a set of attribute values.

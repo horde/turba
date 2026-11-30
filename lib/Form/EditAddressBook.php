@@ -28,7 +28,7 @@ class Turba_Form_EditAddressBook extends Horde_Form
     public function __construct($vars, Horde_Share_Object $addressbook)
     {
         global $injector, $registry;
-        $hordeConfig = $injector->get(\Horde\Core\Config\ConfigLoader::class)->load('horde');
+        $hordeConfig = $injector->get(Horde\Core\Config\ConfigLoader::class)->load('horde');
 
         $this->_addressbook = $addressbook;
 

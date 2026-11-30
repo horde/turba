@@ -240,8 +240,8 @@ class Turba_List implements Countable
                         $b->sortValue[$f] = Horde_String::lower($b->getValue($f) ?? '', true, 'UTF-8');
                     }
 
-                    // Use strcoll for locale-safe comparisons.
-                    $result = strcoll($a->sortValue[$f], $b->sortValue[$f]);
+                    // Use Collation for locale-safe comparisons.
+                    $result = Horde\Util\Collation::compare($a->sortValue[$f], $b->sortValue[$f]);
                     break;
             }
 

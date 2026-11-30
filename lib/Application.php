@@ -94,7 +94,7 @@ class Turba_Application extends Horde_Registry_Application
     protected function _init()
     {
         global $injector, $registry, $session, $prefs;
-        $config = $injector->get(\Horde\Turba\TurbaConfig::class);
+        $config = $injector->get(Horde\Turba\TurbaConfig::class);
 
         if ($config->get('tags.enabled')) {
             /* For now, autoloading the Content_* classes depend on there being
@@ -228,7 +228,7 @@ class Turba_Application extends Horde_Registry_Application
         $menu->add(Horde::url('search.php'), _("_Search"), 'turba-search', null, null, null, (($GLOBALS['prefs']->getValue('initial_page') == 'search.php' && basename($_SERVER['PHP_SELF']) == 'index.php' && strpos($_SERVER['PHP_SELF'], 'addressbooks/index.php') === false) || (basename($_SERVER['PHP_SELF']) == 'browse.php' && Util::getFormData('key') == '**search')) ? 'current' : null);
 
         /* Import/Export */
-        if ($GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('menu.import_export')) {
+        if ($GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('menu.import_export')) {
             $menu->add(Horde::url('data.php'), _("_Import/Export"), 'horde-data');
         }
     }
@@ -241,7 +241,7 @@ class Turba_Application extends Horde_Registry_Application
     public function sidebar($sidebar)
     {
         global $cfgSources;
-        $config = $GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class);
+        $config = $GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class);
 
         if (count($GLOBALS['addSources'])) {
             $sidebar->addNewButton(_("_New Contact"), Horde::url('add.php'));

@@ -19,6 +19,7 @@
  * Horde-wide keys are served by ConfigLoader::load('horde'). Turba keys are
  * served by ConfigLoader::load('turba') and by a TurbaConfig instance.
  */
+
 namespace Horde\Turba\Test\Unit;
 
 trait Turba_Test_ConfigBinding
@@ -33,7 +34,7 @@ trait Turba_Test_ConfigBinding
             ? $injector->getInstance(\Horde\Core\Config\ConfigLoader::class)
             : null;
 
-        $loader = new class($previous, $overlays) {
+        $loader = new class ($previous, $overlays) {
             /**
              * @param object|null                              $previous
              * @param array<string, array<string, mixed>>      $overlays

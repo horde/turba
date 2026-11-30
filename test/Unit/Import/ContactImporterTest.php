@@ -19,6 +19,9 @@ use PHPUnit\Framework\TestCase;
 
 require_once __DIR__ . '/../../Stub/ImportDriver.php';
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_Import_ContactImporterTest extends TestCase
 {
     private Turba_Stub_ImportDriver $driver;

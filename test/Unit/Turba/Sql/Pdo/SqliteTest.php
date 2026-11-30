@@ -49,7 +49,7 @@ class Turba_Unit_Turba_Sql_Pdo_SqliteTest extends Turba_Unit_Turba_Sql_Base
 
     public static function setUpBeforeClass(): void
     {
-        self::$setup = new \Horde_Test_Setup();
+        self::$setup = new Horde_Test_Setup();
         self::createSqlPdoSqlite(self::$setup);
         parent::setUpBeforeClass();
     }

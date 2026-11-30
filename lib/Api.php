@@ -46,7 +46,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function commentCallback($id)
     {
-        $config = $GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class);
+        $config = $GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class);
         if (!$config->get('comments.allow')) {
             return false;
         }
@@ -69,7 +69,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function hasComments()
     {
-        return !empty($GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('comments.allow'));
+        return !empty($GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('comments.allow'));
     }
 
     /**
@@ -174,7 +174,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function getGalUid()
     {
-        $galAddressbook = $GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('gal.addressbook');
+        $galAddressbook = $GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('gal.addressbook');
         return empty($galAddressbook) ? false : $galAddressbook;
     }
 
@@ -1683,7 +1683,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function getClientSource()
     {
-        $clientAddressbook = $GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('client.addressbook');
+        $clientAddressbook = $GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('client.addressbook');
         return empty($clientAddressbook) ? false : $clientAddressbook;
     }
 
@@ -1694,7 +1694,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function clientFields()
     {
-        return $this->fields($GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('client.addressbook'));
+        return $this->fields($GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('client.addressbook'));
     }
 
     /**
@@ -1707,7 +1707,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function getClient($objectId = '')
     {
-        return $this->getContact($GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('client.addressbook'), $objectId);
+        return $this->getContact($GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('client.addressbook'), $objectId);
     }
 
     /**
@@ -1720,7 +1720,7 @@ class Turba_Api extends Horde_Registry_Api
      */
     public function getClients($objectIds = [])
     {
-        return $this->getContacts($GLOBALS['injector']->get(\Horde\Turba\TurbaConfig::class)->get('client.addressbook'), $objectIds);
+        return $this->getContacts($GLOBALS['injector']->get(Horde\Turba\TurbaConfig::class)->get('client.addressbook'), $objectIds);
     }
 
     /**
@@ -2307,7 +2307,7 @@ class Turba_Api extends Horde_Registry_Api
     public function addAddressbook($name, array $params = [])
     {
         global $injector, $prefs;
-        $config = $injector->get(\Horde\Turba\TurbaConfig::class);
+        $config = $injector->get(Horde\Turba\TurbaConfig::class);
         $sharesSource = $config->get('shares.source');
 
         $cfgSources = Turba::availableSources();
@@ -2365,7 +2365,7 @@ class Turba_Api extends Horde_Registry_Api
     public function resetActiveSyncContactsState($notify = false)
     {
         global $injector, $notification, $prefs;
-        $hordeConfig = $injector->get(\Horde\Core\Config\ConfigLoader::class)->load('horde');
+        $hordeConfig = $injector->get(Horde\Core\Config\ConfigLoader::class)->load('horde');
 
         if (empty($hordeConfig->get('activesync.enabled'))) {
             return;

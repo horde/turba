@@ -13,7 +13,6 @@
  * @license    http://www.horde.org/licenses/apache Apache-like
  */
 
-
 namespace Horde\Turba\Test\Unit;
 
 define('HORDE_CONFIG_BASE', 'vendor/horde/horde/config');
@@ -40,13 +39,16 @@ require __DIR__ . '/Stub/Hooks.php';
 use PHPUnit\Framework\TestCase;
 use Horde_Injector;
 use Horde_Injector_TopLevel;
-use \Horde_Test_Setup;
+use Horde_Test_Setup;
 use Horde_Session;
 use Horde_Secret;
 use Horde_Test_Stub_Factory;
 use Horde_Support_Randomid;
 use Horde_Share_Base;
 
+/**
+ * @coversNothing
+ */
 class TestBase extends TestCase
 {
     use Turba_Test_ConfigBinding;

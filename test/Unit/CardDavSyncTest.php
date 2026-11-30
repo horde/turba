@@ -25,6 +25,7 @@ use PHPUnit\Framework\TestCase;
  * @license http://www.horde.org/licenses/apache ASL
  * @package Turba
  * @subpackage UnitTests
+ * @coversNothing
  */
 class Turba_Unit_CardDavSyncTest extends TestCase
 {

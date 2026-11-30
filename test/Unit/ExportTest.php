@@ -15,6 +15,9 @@ use Horde_Test_Setup;
 use Turba_Driver;
 use Turba_Object;
 
+/**
+ * @coversNothing
+ */
 class Turba_Unit_ExportTest extends TestBase
 {
     protected $contact;

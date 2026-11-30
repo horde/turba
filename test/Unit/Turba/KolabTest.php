@@ -38,6 +38,7 @@ require_once __DIR__ . '/Base.php';
  */
 
 use PHPUnit\Framework\Attributes\CoversNothing;
+use Horde_Test_Setup;
 
 #[CoversNothing]
 #[BackupGlobals(false)]
@@ -54,7 +55,7 @@ class Turba_Unit_Turba_KolabTest extends Turba_Unit_Turba_Base
 
     public static function setUpBeforeClass(): void
     {
-        self::$setup = new \Horde_Test_Setup();
+        self::$setup = new Horde_Test_Setup();
         parent::setUpBeforeClass();
         //self::createKolabShares(self::$setup);
     }
