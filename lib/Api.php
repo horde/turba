@@ -727,6 +727,9 @@ class Turba_Api extends Horde_Registry_Api
                             foreach ($iCal->getComponents() as $c) {
                                 if ($c instanceof Horde_Icalendar_Vcard) {
                                     $content = $driver->toHash($c);
+                                    if (!$this->_hasContent($content)) {
+                                        continue;
+                                    }
                                     $result = $driver->search($content);
                                     if (count($result)) {
                                         continue;
@@ -743,6 +746,11 @@ class Turba_Api extends Horde_Registry_Api
                 default:
                     throw new Turba_Exception(sprintf(_("Unsupported Content-Type: %s"), $contentType));
             }
+        }
+
+        // An empty search would match every existing contact.
+        if (!$this->_hasContent($content)) {
+            throw new Turba_Exception(_("No usable contact data was found."));
         }
 
         if (!empty($options['match_on_email'])) {
@@ -2440,6 +2448,24 @@ class Turba_Api extends Horde_Registry_Api
     }
 
     /* Helper methods. */
+
+    /**
+     * Returns whether a contact hash has at least one non-empty value.
+     *
+     * @param mixed $content  Contact hash.
+     */
+    protected function _hasContent($content): bool
+    {
+        if (!is_array($content)) {
+            return false;
+        }
+        foreach ($content as $value) {
+            if (is_array($value) ? !empty($value) : (string) $value !== '') {
+                return true;
+            }
+        }
+        return false;
+    }
 
     /**
      */
