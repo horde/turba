@@ -17,10 +17,9 @@ Horde_Registry::appInit('turba');
 
 /* If default source is not browsable, try one from the addressbooks pref */
 if (empty($cfgSources[Turba::$source]['browse'])) {
-    $addressbooks = Turba::getAddressBooks();
-    foreach ($addressbooks as $source) {
-        if (!empty($cfgSources[$source]['browse'])) {
-            Turba::$source = $source;
+    foreach (Turba::getAddressBooks() as $key => $source) {
+        if (!empty($source['browse'])) {
+            Turba::$source = $key;
             break;
         }
     }
