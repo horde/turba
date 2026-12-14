@@ -36,6 +36,11 @@ msgstr "Engade unha axenda de enderezos IMSP"
 msgid " Delete IMSP Address Book"
 msgstr "Elimina unha axenda de enderezos IMSP"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Rexistros nesta páxina: %1$d de %2$d"
+
 #: data.php:455
 #, php-format
 msgid "\"%s\" already exists and was not imported."

@@ -224,6 +224,11 @@ msgstr "Breyta"
 msgid "Email"
 msgstr "Netfang"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Færslur á þessari síðu: %1$d af %2$d"
+
 #: templates/browse/actions.inc:6 templates/data/export.inc:46
 msgid "Export"
 msgstr "Flytja út"

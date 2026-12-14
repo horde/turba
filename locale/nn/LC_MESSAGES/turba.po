@@ -95,6 +95,11 @@ msgstr "Endre"
 msgid "Email"
 msgstr "E-post"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Oppføringar på denne sida: %1$d av %2$d"
+
 msgid "Error while searching directory."
 msgstr "Feil ved søking i katalog."
 

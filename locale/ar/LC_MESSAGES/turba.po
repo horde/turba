@@ -16,6 +16,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "الإدخالات في هذه الصفحة: %1$d من %2$d"
+
 #: config/prefs.php.dist:90
 msgid "\"Firstname Lastname\"  (ie. John Doe)"
 msgstr "\"الاسم ، اللقب\"  (مثال: محمد العربي)"

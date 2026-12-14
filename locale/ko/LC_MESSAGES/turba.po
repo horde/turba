@@ -564,6 +564,11 @@ msgstr "이메일"
 msgid "Entries"
 msgstr "입력내용"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "이 페이지의 입력내용: %1$d/%2$d"
+
 #: lib/View/Browse.php:320 lib/View/Browse.php:387
 #, php-format
 msgid "Error adding %d contact(s) to list."

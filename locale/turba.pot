@@ -192,8 +192,8 @@ msgstr ""
 msgid "Alias"
 msgstr ""
 
-#: search.php:53 templates/list/alphaPager.inc:6
-#: templates/list/alphaPager.inc:8 templates/search/basic.html.php:12
+#: search.php:53 templates/list/alphaPager.inc:8
+#: templates/list/alphaPager.inc:10 templates/search/basic.html.php:12
 msgid "All"
 msgstr ""
 
@@ -606,6 +606,11 @@ msgstr ""
 
 #: lib/Ajax/Application/Handler/Smartmobile.php:55
 msgid "Entries"
+msgstr ""
+
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
 msgstr ""
 
 #: lib/View/Browse.php:352

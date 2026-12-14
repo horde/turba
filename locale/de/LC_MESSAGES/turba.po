@@ -580,6 +580,11 @@ msgstr "E-Mail-Adressen"
 msgid "Entries"
 msgstr "Einträge"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Einträge auf dieser Seite: %1$d von %2$d"
+
 #: lib/View/Browse.php:316
 #, php-format
 msgid "Error adding %d contact(s) to list."

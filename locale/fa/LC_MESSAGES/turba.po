@@ -31,6 +31,11 @@ msgstr "اضافه کردن یک کتابچهٔ آدرس IMSP"
 msgid " Delete IMSP Addressbook"
 msgstr "حذف کتابچهٔ آدرس IMSP"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "موارد این صفحه: %1$d از %2$d"
+
 #
 #: data.php:299
 #, php-format

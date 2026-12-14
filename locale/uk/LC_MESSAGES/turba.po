@@ -565,6 +565,11 @@ msgstr "Е-пошти"
 msgid "Entries"
 msgstr "Записи"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Записи на цій сторінці: %1$d з %2$d"
+
 #: lib/View/Browse.php:314
 #, php-format
 msgid "Error adding %d contact(s) to list."
