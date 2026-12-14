@@ -28,6 +28,11 @@ msgstr "Dodaj IMSP Imenik"
 msgid " Delete IMSP Address Book"
 msgstr "Zbriši IMSP Imenik"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Vnosi na tej strani: %1$d od %2$d"
+
 #: data.php:351
 #, php-format
 msgid "\"%s\" already exists and was not imported."

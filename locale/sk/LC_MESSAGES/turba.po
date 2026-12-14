@@ -576,6 +576,11 @@ msgstr "E-Maily"
 msgid "Entries"
 msgstr "Záznamy"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Záznamy na tejto stránke: %1$d z %2$d"
+
 #: lib/View/Browse.php:320 lib/View/Browse.php:387
 #, php-format
 msgid "Error adding %d contact(s) to list."

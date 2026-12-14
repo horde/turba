@@ -23,6 +23,11 @@ msgstr "Afegir una Llibreta d'adreces IMSP "
 msgid " Delete IMSP Address Book"
 msgstr "Suprimir una llibreta d'adreces IMSP"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Entrades en aquesta pàgina: %1$d de %2$d"
+
 #: data.php:325
 #, php-format
 msgid "\"%s\" already exists and was not imported."

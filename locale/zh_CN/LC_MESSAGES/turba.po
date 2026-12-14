@@ -23,6 +23,11 @@ msgstr "添加 IMSP 地址簿"
 msgid " Delete IMSP Address Book"
 msgstr "删除 IMSP 地址簿"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "本页条目：%1$d（共 %2$d）"
+
 #: data.php:342
 #, php-format
 msgid "\"%s\" already exists and was not imported."

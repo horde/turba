@@ -558,6 +558,11 @@ msgstr "メールアドレス"
 msgid "Entries"
 msgstr "エントリー"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "このページのエントリー: %1$d件（%2$d件中）"
+
 #: lib/View/Browse.php:320 lib/View/Browse.php:387
 #, php-format
 msgid "Error adding %d contact(s) to list."

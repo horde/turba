@@ -98,6 +98,11 @@ msgstr "Editare"
 msgid "Email"
 msgstr "E-mail"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Intrări pe această pagină: %1$d din %2$d"
+
 msgid "Error"
 msgstr "Eroare"
 

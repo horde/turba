@@ -17,6 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Poster på den här sidan: %1$d av %2$d"
+
 #: data.php:449
 #, php-format
 msgid "\"%s\" already exists and was not imported."

@@ -1,5 +1,7 @@
-<?php if (count($this) > $prefs->getValue('perpage')): ?>
 <div class="turbaPager">
+<?php $total = count($this); ?>
+ <div><?php echo sprintf(_('Entries on this page: %1$d of %2$d'), $numDisplayed, $total) ?></div>
+<?php if ($total > $prefs->getValue('perpage')): ?>
 <?php
 $currentPage = Horde_String::upper($page);
 if ($currentPage == '*') {
@@ -23,5 +25,5 @@ for ($i = 65; $i < 91; $i++) {
     }
 }
 ?>
-</div>
 <?php endif; ?>
+</div>

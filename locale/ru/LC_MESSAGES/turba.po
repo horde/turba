@@ -17,6 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Записи на этой странице: %1$d из %2$d"
+
 #: config/prefs.php.dist:118
 msgid "\"Firstname Lastname\"  (ie. John Doe)"
 msgstr "\"Имя Фамилия\" (Вася Пупкин)"

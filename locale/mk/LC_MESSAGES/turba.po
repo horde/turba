@@ -79,6 +79,11 @@ msgstr "Уреди"
 msgid "Email"
 msgstr "е-пошта"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Записи на оваа страница: %1$d од %2$d"
+
 msgid "Error"
 msgstr "Грешка"
 

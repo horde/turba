@@ -537,6 +537,11 @@ msgstr "E-pasti"
 msgid "Entries"
 msgstr "Ieraksti"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Ieraksti šajā lapā: %1$d no %2$d"
+
 #: lib/View/Browse.php:327 lib/View/Browse.php:394
 #, php-format
 msgid "Error adding %d contact(s) to list."

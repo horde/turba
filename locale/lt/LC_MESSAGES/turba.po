@@ -17,6 +17,11 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
 "%100<10 || n%100>=20) ? 1 : 2);\n"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Įrašai šiame puslapyje: %1$d iš %2$d"
+
 #: data.php:464
 #, php-format
 msgid "\"%s\" already exists and was not imported."

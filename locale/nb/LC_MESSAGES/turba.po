@@ -98,6 +98,11 @@ msgstr "Rediger"
 msgid "Email"
 msgstr "Epost"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Oppføringer på denne siden: %1$d av %2$d"
+
 msgid "Error"
 msgstr "Feil"
 

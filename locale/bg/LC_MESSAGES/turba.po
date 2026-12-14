@@ -115,6 +115,11 @@ msgstr "Редактирай '%s'"
 msgid "Email"
 msgstr "Писмо"
 
+#: templates/list/alphaPager.inc:3
+#, php-format
+msgid "Entries on this page: %1$d of %2$d"
+msgstr "Записи на тази страница: %1$d от %2$d"
+
 msgid "Error while searching directory."
 msgstr "Грешка при търсенето в каталога."
 
