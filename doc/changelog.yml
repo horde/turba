@@ -1,4 +1,16 @@
 ---
+5.1.1:
+  api: 5.1.1
+  state:
+    release: stable
+    api: stable
+  date: 2026-12-15
+  license:
+    identifier: Apache-1.1
+    uri: https://spdx.org/licenses/Apache-1.1.html
+  notes: |-
+    fix(turba): select the first browsable address book by key
+    Upgrade tests to use PHPUnit 13
 5.1.0:
   api: 5.1.0
   state:
